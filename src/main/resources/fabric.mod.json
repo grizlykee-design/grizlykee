@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "id": "pearlfollow",
+  "version": "1.0.0",
+  "name": "PearlFollow",
+  "environment": "client",
+  "entrypoints": { "client": ["hu.pearlfollow.PearlFollow"] },
+  "depends": { "minecraft": "1.20.1", "fabric-api": "*", "java": ">=17" }
+}
